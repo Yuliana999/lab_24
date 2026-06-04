@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#container h3 {
+    background-color: #e0e0e0;
+    padding: 8px 12px;
+    margin: 5px 0;
+}
+
+#container div {
+    background-color: #fff3cd;
+    padding: 8px 12px;
+    margin: 5px 0;
+    border: 1px solid #ffc107;
+}

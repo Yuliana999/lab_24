@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    padding: 8px 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+}
